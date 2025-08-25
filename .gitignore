@@ -138,6 +138,7 @@ celerybeat.pid
 .myenv
 .envrc
 .venv
+myenv/
 env/
 venv/
 ENV/
